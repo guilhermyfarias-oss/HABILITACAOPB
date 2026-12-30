@@ -1,0 +1,4 @@
+Envie index.html e a pasta assets para a raiz da hospedagem (HTTPS).
+No fim do index.html: GA4 = ID 'G-...'; PIXEL = ID numérico; HERO_IMG / HERO_VIDEO = caminhos das mídias do topo.
+Sem domínio: faltam canonical, og:image, sitemap.xml e robots.txt.
+Sem política de privacidade: não ative GA4/Pixel antes de publicar uma.
